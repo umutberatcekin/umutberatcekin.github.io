@@ -4,12 +4,64 @@
   <meta name="google-site-verification" content="kLccakV2xWGmtXnT0QdKUk0byjk68l9pQ3n0viQkE30" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Umut Berat Çekin | Yazılım Geliştirici & Web Tasarım</title>
-  <meta name="description" content="Umut Berat Çekin — Sakarya Farabi MTAL 12. sınıf öğrencisi, mobil uygulama geliştirici ve turizm acentaları için web tasarım ve geliştirme." />
+  <title>Umut Berat Çekin | Yazılım Geliştirici, Mobil Uygulama &amp; Turizm Web Tasarımı</title>
+  <meta name="description" content="Umut Berat Çekin — Sakarya'da yaşayan yazılım geliştirici ve Farabi MTAL 12. sınıf öğrencisi. Mobil uygulama geliştirme, turizm acentaları için web tasarım ve arayüz projeleri." />
+  <link rel="canonical" href="https://umutberatcekin.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Umut Berat Çekin | Yazılım Geliştirici &amp; Web Tasarım" />
+  <meta property="og:description" content="Sakarya Farabi MTAL 12. sınıf öğrencisi; mobil uygulama geliştirme, turizm acentaları için kurumsal web ve yönetim arayüzleri." />
+  <meta property="og:url" content="https://umutberatcekin.github.io/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://umutberatcekin.github.io/#person",
+        "name": "Umut Berat Çekin",
+        "url": "https://umutberatcekin.github.io/",
+        "email": "mailto:fumbilisim@gmail.com",
+        "jobTitle": "Yazılım Geliştirici ve Bilişim Teknolojileri Öğrencisi",
+        "description": "Sakarya'da yaşayan yazılım geliştirici ve bilişim teknolojileri öğrencisi. Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak zorunlu mesleki stajını sürdürmekte; mobil uygulama ve turizm sektörü için web/arayüz projeleri geliştirmektedir.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sakarya",
+          "addressRegion": "Sakarya",
+          "addressCountry": "TR"
+        },
+        "affiliation": {
+          "@type": "EducationalOrganization",
+          "name": "Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi",
+          "alternateName": "Farabi MTAL"
+        },
+        "knowsAbout": [
+          "Mobil Uygulama Geliştirme",
+          "Turizm Acentaları İçin Web Tasarım",
+          "Kurumsal Web Geliştirme",
+          "Kullanıcı Arayüzü (UI) ve Kullanıcı Deneyimi (UX) Tasarımı",
+          "Bilişim Teknolojileri"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://umutberatcekin.github.io/#website",
+        "url": "https://umutberatcekin.github.io/",
+        "name": "Umut Berat Çekin — Kişisel Portfolyo ve Dijital Profil",
+        "inLanguage": "tr",
+        "author": {
+          "@id": "https://umutberatcekin.github.io/#person"
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --bg: #0b1120;
       --card: #111827;
+      --card-alt: #0f172a;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #38bdf8;
@@ -33,12 +85,12 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
     }
 
     .hero {
-      background: rgba(17, 24, 39, 0.85);
+      background: rgba(17, 24, 39, 0.88);
       border: 1px solid var(--border);
       border-radius: 20px;
       padding: 36px;
@@ -68,6 +120,28 @@
     .lead {
       color: var(--muted);
       font-size: 1.05rem;
+      margin-bottom: 20px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 0.86rem;
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
     }
 
     .grid {
@@ -90,15 +164,42 @@
       border-color: rgba(56, 189, 248, 0.45);
     }
 
-    .card h2 {
-      font-size: 1.15rem;
+    .card h2,
+    .card h3 {
+      font-size: 1.12rem;
       margin-bottom: 10px;
       color: var(--text);
     }
 
     .card p {
       color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .focus-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .focus-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .focus-list li {
+      color: var(--muted);
       font-size: 0.96rem;
+      padding-left: 16px;
+      border-left: 2px solid var(--accent);
+    }
+
+    .focus-list strong {
+      color: var(--text);
     }
 
     .contact {
@@ -148,7 +249,7 @@
 </head>
 <body>
   <main class="container">
-    <section class="hero">
+    <section class="hero" aria-label="Hakkında">
       <span class="badge">Sakarya • Bilişim &amp; Yazılım</span>
       <h1>Umut Berat Çekin</h1>
       <p class="lead">
@@ -156,32 +257,52 @@
         Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak bilişim alanında
         zorunlu mesleki stajını sürdürmekte; aynı zamanda mobil uygulama ve kurumsal web geliştirme projeleri üretmektedir.
       </p>
+      <div class="meta-strip">
+        <span class="pill">Konum: Sakarya, Türkiye</span>
+        <span class="pill">Eğitim: Farabi MTAL (12. Sınıf)</span>
+        <span class="pill">Odak: Mobil &amp; Turizm Web</span>
+      </div>
     </section>
 
-    <section class="grid">
+    <section class="grid" aria-label="Uzmanlık Alanları">
       <article class="card">
         <h2>Mobil Uygulama Geliştirme</h2>
         <p>
-          Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı ve modern arayüzlü mobil uygulamalar geliştirmektedir.
+          Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı, anlaşılır ve modern arayüzlü mobil uygulamalar geliştirmektedir.
         </p>
       </article>
 
       <article class="card">
         <h2>Turizm Acentaları İçin Web</h2>
         <p>
-          Turizm firmaları ve seyahat acentaları için kurumsal web siteleri, dijital tanıtım sayfaları ve yönetim arayüzleri tasarlamaktadır.
+          Turizm firmaları ve seyahat acentaları için kurumsal web siteleri, dijital tanıtım sayfaları ve operasyonel yönetim arayüzleri tasarlamaktadır.
         </p>
       </article>
 
       <article class="card">
         <h2>Bilişim &amp; Staj Çalışmaları</h2>
         <p>
-          Bilişim teknolojileri alanındaki staj eğitiminin yanı sıra arayüz tasarımı ve kullanıcı deneyimi odaklı dijital projeler üzerinde çalışmaktadır.
+          Bilişim teknolojileri alanındaki staj eğitiminin yanı sıra temiz arayüz tasarımı, performans ve kullanıcı deneyimi odaklı dijital projeler üzerinde çalışmaktadır.
         </p>
       </article>
     </section>
 
-    <section class="contact">
+    <section class="focus-box" aria-label="Çalışma Odakları">
+      <h2 class="section-title">Öne Çıkan Çalışma Alanları</h2>
+      <ul class="focus-list">
+        <li>
+          <strong>Günlük Odaklı Mobil Uygulamalar:</strong> Karmaşık menülerden uzak, hızlı açılan ve günlük akışı kolaylaştıran sade mobil çözümler.
+        </li>
+        <li>
+          <strong>Turizm Sektörü Dijital Çözümleri:</strong> Acentalar ve ulaşım/turizm işletmeleri için bilgilendirici web sayfaları ve düzenli panel görünümleri.
+        </li>
+        <li>
+          <strong>Arayüz (UI) ve Deneyim (UX):</strong> Okunabilir tipografi, dengeli kart yapısı ve mobil/masaüstü uyumlu temiz sayfa düzenleri.
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact" aria-label="İletişim">
       <div>
         <h2>İletişim</h2>
         <p>E-posta: fumbilisim@gmail.com</p>
@@ -190,7 +311,7 @@
     </section>
 
     <footer>
-      © 2026 Umut Berat Çekin
+      © 2026 Umut Berat Çekin — Sakarya
     </footer>
   </main>
 </body>
