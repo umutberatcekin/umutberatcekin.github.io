@@ -52,6 +52,24 @@
         "author": {
           "@id": "https://umutberatcekin.github.io/#person"
         }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Günlük Odaklı Mobil Uygulama Projesi",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android, iOS",
+        "creator": {
+          "@id": "https://umutberatcekin.github.io/#person"
+        },
+        "description": "Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı ve modern arayüzlü mobil uygulama."
+      },
+      {
+        "@type": "WebSite",
+        "name": "Turizm Acentası Kurumsal Web ve Yönetim Arayüzü",
+        "creator": {
+          "@id": "https://umutberatcekin.github.io/#person"
+        },
+        "description": "Turizm ve seyahat acentaları için tanıtım sayfası, kurumsal görünüm ve operasyonel yönetim arayüzü çalışması."
       }
     ]
   }
@@ -138,6 +156,10 @@
       border-radius: 10px;
     }
 
+    .section-block {
+      margin-bottom: 24px;
+    }
+
     .section-title {
       font-size: 1.25rem;
       margin-bottom: 14px;
@@ -148,7 +170,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 18px;
-      margin-bottom: 24px;
     }
 
     .card {
@@ -162,6 +183,17 @@
     .card:hover {
       transform: translateY(-3px);
       border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
     }
 
     .card h2,
@@ -264,27 +296,62 @@
       </div>
     </section>
 
-    <section class="grid" aria-label="Uzmanlık Alanları">
-      <article class="card">
-        <h2>Mobil Uygulama Geliştirme</h2>
-        <p>
-          Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı, anlaşılır ve modern arayüzlü mobil uygulamalar geliştirmektedir.
-        </p>
-      </article>
+    <section class="section-block" aria-label="Uzmanlık Alanları">
+      <h2 class="section-title">Uzmanlık Alanları</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="card-tag">Mobil</span>
+          <h3>Mobil Uygulama Geliştirme</h3>
+          <p>
+            Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı, anlaşılır ve modern arayüzlü mobil uygulamalar geliştirmektedir.
+          </p>
+        </article>
 
-      <article class="card">
-        <h2>Turizm Acentaları İçin Web</h2>
-        <p>
-          Turizm firmaları ve seyahat acentaları için kurumsal web siteleri, dijital tanıtım sayfaları ve operasyonel yönetim arayüzleri tasarlamaktadır.
-        </p>
-      </article>
+        <article class="card">
+          <span class="card-tag">Turizm &amp; Web</span>
+          <h3>Turizm Acentaları İçin Web</h3>
+          <p>
+            Turizm firmaları ve seyahat acentaları için kurumsal web siteleri, dijital tanıtım sayfaları ve operasyonel yönetim arayüzleri tasarlamaktadır.
+          </p>
+        </article>
 
-      <article class="card">
-        <h2>Bilişim &amp; Staj Çalışmaları</h2>
-        <p>
-          Bilişim teknolojileri alanındaki staj eğitiminin yanı sıra temiz arayüz tasarımı, performans ve kullanıcı deneyimi odaklı dijital projeler üzerinde çalışmaktadır.
-        </p>
-      </article>
+        <article class="card">
+          <span class="card-tag">UI / UX &amp; Bilişim</span>
+          <h3>Bilişim &amp; Staj Çalışmaları</h3>
+          <p>
+            Bilişim teknolojileri alanındaki staj eğitiminin yanı sıra temiz arayüz tasarımı, performans ve kullanıcı deneyimi odaklı dijital projeler üzerinde çalışmaktadır.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-label="Projeler">
+      <h2 class="section-title">Projeler</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="card-tag">Mobil Uygulama</span>
+          <h3>Günlük Kullanım ve Planlama Uygulaması</h3>
+          <p>
+            Günlük akışı düzenli takip etmeye ve sade bir kullanıcı deneyimi sunmaya odaklanan, modern arayüzlü mobil uygulama çalışması.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Turizm Web &amp; Panel</span>
+          <h3>Turizm Acentası Web ve Yönetim Arayüzü</h3>
+          <p>
+            Turizm işletmeleri için kurumsal tanıtım, sefer/organizasyon bilgilendirmesi ve düzenli yönetim ekranları sunan web ve arayüz projesi.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card-tag">Dijital Kimlik &amp; Arayüz</span>
+          <h3>Kurumsal Tanıtım ve Arayüz Tasarımları</h3>
+          <p>
+            Marka görünümünü netleştiren, okunabilir ve mobil/masaüstü uyumlu web sayfaları ile kullanıcı arayüzü tasarımları.
+          </p>
+        </article>
+      </div>
     </section>
 
     <section class="focus-box" aria-label="Çalışma Odakları">
