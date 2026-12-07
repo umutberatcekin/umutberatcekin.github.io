@@ -22,6 +22,10 @@
         "name": "Umut Berat Çekin",
         "url": "https://umutberatcekin.github.io/",
         "email": "mailto:fumbilisim@gmail.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/umutberatcekin/",
+          "https://github.com/umutberatcekin"
+        ],
         "jobTitle": "Yazılım Geliştirici ve Bilişim Teknolojileri Öğrencisi",
         "description": "Sakarya'da yaşayan yazılım geliştirici ve bilişim teknolojileri öğrencisi. Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak zorunlu mesleki stajını sürdürmekte; mobil uygulama geliştirmenin yanı sıra Adariva, Adapir, Adakar, Karakadılar ve Yaser gibi turizm acentalarıyla afiş ve yazılım çalışmaları yürütmektedir.",
         "address": {
@@ -286,6 +290,12 @@
       font-size: 0.95rem;
     }
 
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     .btn {
       display: inline-block;
       background: var(--accent);
@@ -299,6 +309,22 @@
 
     .btn:hover {
       opacity: 0.9;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: var(--card-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      transition: border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(56, 189, 248, 0.5);
     }
 
     footer {
@@ -419,7 +445,10 @@
         <h2>İletişim</h2>
         <p>E-posta: fumbilisim@gmail.com</p>
       </div>
-      <a class="btn" href="mailto:fumbilisim@gmail.com">E-posta Gönder</a>
+      <div class="btn-group">
+        <a class="btn-secondary" href="https://www.linkedin.com/in/umutberatcekin/" target="_blank" rel="noopener noreferrer">LinkedIn Profili</a>
+        <a class="btn" href="mailto:fumbilisim@gmail.com">E-posta Gönder</a>
+      </div>
     </section>
 
     <footer>
