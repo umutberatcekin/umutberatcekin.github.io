@@ -5,11 +5,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Umut Berat Çekin | Yazılım Geliştirici, Mobil Uygulama &amp; Turizm Web Tasarımı</title>
-  <meta name="description" content="Umut Berat Çekin — Sakarya'da yaşayan yazılım geliştirici ve Farabi MTAL 12. sınıf öğrencisi. Mobil uygulama geliştirme, turizm acentaları için web tasarım ve arayüz projeleri." />
+  <meta name="description" content="Umut Berat Çekin — Sakarya'da yaşayan yazılım geliştirici ve Farabi MTAL 12. sınıf öğrencisi. Adariva, Adapir, Adakar, Karakadılar ve Yaser gibi turizm acentalarıyla afiş ve yazılım çalışmaları." />
   <link rel="canonical" href="https://umutberatcekin.github.io/" />
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Umut Berat Çekin | Yazılım Geliştirici &amp; Web Tasarım" />
-  <meta property="og:description" content="Sakarya Farabi MTAL 12. sınıf öğrencisi; mobil uygulama geliştirme, turizm acentaları için kurumsal web ve yönetim arayüzleri." />
+  <meta property="og:description" content="Sakarya Farabi MTAL 12. sınıf öğrencisi; mobil uygulama geliştirme, turizm acentaları için afiş, web ve yazılım çalışmaları." />
   <meta property="og:url" content="https://umutberatcekin.github.io/" />
 
   <script type="application/ld+json">
@@ -23,7 +23,7 @@
         "url": "https://umutberatcekin.github.io/",
         "email": "mailto:fumbilisim@gmail.com",
         "jobTitle": "Yazılım Geliştirici ve Bilişim Teknolojileri Öğrencisi",
-        "description": "Sakarya'da yaşayan yazılım geliştirici ve bilişim teknolojileri öğrencisi. Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak zorunlu mesleki stajını sürdürmekte; mobil uygulama ve turizm sektörü için web/arayüz projeleri geliştirmektedir.",
+        "description": "Sakarya'da yaşayan yazılım geliştirici ve bilişim teknolojileri öğrencisi. Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak zorunlu mesleki stajını sürdürmekte; mobil uygulama geliştirmenin yanı sıra Adariva, Adapir, Adakar, Karakadılar ve Yaser gibi turizm acentalarıyla afiş ve yazılım çalışmaları yürütmektedir.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Sakarya",
@@ -37,8 +37,8 @@
         },
         "knowsAbout": [
           "Mobil Uygulama Geliştirme",
-          "Turizm Acentaları İçin Web Tasarım",
-          "Kurumsal Web Geliştirme",
+          "Turizm Acentaları İçin Yazılım ve Web Çözümleri",
+          "Turizm Afiş ve Tanıtım Tasarımı",
           "Kullanıcı Arayüzü (UI) ve Kullanıcı Deneyimi (UX) Tasarımı",
           "Bilişim Teknolojileri"
         ]
@@ -64,12 +64,19 @@
         "description": "Kişisel kullanımlara ve günlük ihtiyaçlara yönelik sade, hızlı ve modern arayüzlü mobil uygulama."
       },
       {
-        "@type": "WebSite",
-        "name": "Turizm Acentası Kurumsal Web ve Yönetim Arayüzü",
+        "@type": "CreativeWork",
+        "name": "Turizm Acentaları İçin Afiş ve Yazılım Çalışmaları",
         "creator": {
           "@id": "https://umutberatcekin.github.io/#person"
         },
-        "description": "Turizm ve seyahat acentaları için tanıtım sayfası, kurumsal görünüm ve operasyonel yönetim arayüzü çalışması."
+        "about": [
+          "Adariva Turizm",
+          "Adapir Turizm",
+          "Adakar Turizm",
+          "Karakadılar Turizm",
+          "Yaser Turizm"
+        ],
+        "description": "Adariva, Adapir, Adakar, Karakadılar ve Yaser gibi turizm acentalarıyla tanıtım afişleri, kurumsal dijital görünüm ve yazılım/arayüz odaklı çalışmalar."
       }
     ]
   }
@@ -216,11 +223,34 @@
       margin-bottom: 24px;
     }
 
+    .focus-box > p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-top: 6px;
+    }
+
+    .agency-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .agency-chip {
+      background: var(--card-alt);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
     .focus-list {
       list-style: none;
       display: grid;
       gap: 12px;
-      margin-top: 12px;
+      margin-top: 18px;
     }
 
     .focus-list li {
@@ -287,12 +317,13 @@
       <p class="lead">
         Umut Berat Çekin, Sakarya'da yaşayan bir yazılım geliştirici ve bilişim teknolojileri öğrencisidir.
         Sakarya Farabi Mesleki ve Teknik Anadolu Lisesi (Farabi MTAL) 12. sınıf öğrencisi olarak bilişim alanında
-        zorunlu mesleki stajını sürdürmekte; aynı zamanda mobil uygulama ve kurumsal web geliştirme projeleri üretmektedir.
+        zorunlu mesleki stajını sürdürmekte; mobil uygulama geliştirmenin yanı sıra turizm sektörü için yazılım,
+        web arayüzü ve tanıtım afişi çalışmaları üretmektedir.
       </p>
       <div class="meta-strip">
         <span class="pill">Konum: Sakarya, Türkiye</span>
         <span class="pill">Eğitim: Farabi MTAL (12. Sınıf)</span>
-        <span class="pill">Odak: Mobil &amp; Turizm Web</span>
+        <span class="pill">Odak: Mobil, Turizm Yazılım &amp; Afiş</span>
       </div>
     </section>
 
@@ -308,18 +339,18 @@
         </article>
 
         <article class="card">
-          <span class="card-tag">Turizm &amp; Web</span>
-          <h3>Turizm Acentaları İçin Web</h3>
+          <span class="card-tag">Turizm &amp; Yazılım</span>
+          <h3>Turizm Acentaları İçin Yazılım ve Web</h3>
           <p>
-            Turizm firmaları ve seyahat acentaları için kurumsal web siteleri, dijital tanıtım sayfaları ve operasyonel yönetim arayüzleri tasarlamaktadır.
+            Turizm acentalarının operasyonel süreçlerini ve dijital görünürlüğünü destekleyen web sayfaları, yönetim arayüzleri ve yazılım çözümleri üretmektedir.
           </p>
         </article>
 
         <article class="card">
-          <span class="card-tag">UI / UX &amp; Bilişim</span>
-          <h3>Bilişim &amp; Staj Çalışmaları</h3>
+          <span class="card-tag">Afiş &amp; Arayüz</span>
+          <h3>Tanıtım Afişi ve UI / UX Tasarımı</h3>
           <p>
-            Bilişim teknolojileri alanındaki staj eğitiminin yanı sıra temiz arayüz tasarımı, performans ve kullanıcı deneyimi odaklı dijital projeler üzerinde çalışmaktadır.
+            Sefer, organizasyon ve kampanya duyuruları için dikkat çekici afiş tasarımları ile kullanıcı dostu arayüzler hazırlamaktadır.
           </p>
         </article>
       </div>
@@ -337,34 +368,48 @@
         </article>
 
         <article class="card">
-          <span class="card-tag">Turizm Web &amp; Panel</span>
-          <h3>Turizm Acentası Web ve Yönetim Arayüzü</h3>
+          <span class="card-tag">Turizm Yazılım &amp; Web</span>
+          <h3>Turizm Acentası Yazılım ve Web Arayüzü</h3>
           <p>
-            Turizm işletmeleri için kurumsal tanıtım, sefer/organizasyon bilgilendirmesi ve düzenli yönetim ekranları sunan web ve arayüz projesi.
+            Adariva, Adapir, Adakar, Karakadılar ve Yaser gibi turizm acentalarına yönelik kurumsal web görünümleri, panel arayüzleri ve yazılım geliştirme çalışmaları.
           </p>
         </article>
 
         <article class="card">
-          <span class="card-tag">Dijital Kimlik &amp; Arayüz</span>
-          <h3>Kurumsal Tanıtım ve Arayüz Tasarımları</h3>
+          <span class="card-tag">Afiş &amp; Dijital Tanıtım</span>
+          <h3>Turizm Duyuru ve Kampanya Afişleri</h3>
           <p>
-            Marka görünümünü netleştiren, okunabilir ve mobil/masaüstü uyumlu web sayfaları ile kullanıcı arayüzü tasarımları.
+            Turizm acentalarının duyuru, sefer ve tanıtım ihtiyaçlarına uygun okunabilir, düzenli ve marka diliyle uyumlu afiş tasarımları.
           </p>
         </article>
       </div>
     </section>
 
-    <section class="focus-box" aria-label="Çalışma Odakları">
-      <h2 class="section-title">Öne Çıkan Çalışma Alanları</h2>
+    <section class="focus-box" aria-label="Turizm Acentası Çalışmaları">
+      <h2 class="section-title">Turizm Acentalarıyla Afiş ve Yazılım Çalışmaları</h2>
+      <p>
+        Turizm sektöründeki işletmelerle yürüttüğüm çalışmalarda; duyuru ve tanıtım süreçlerini güçlendiren
+        <strong>afiş tasarımlarını</strong>, düzenli bilgi akışı sağlayan <strong>web ve yönetim arayüzlerini</strong> ve
+        ihtiyaca göre şekillenen <strong>yazılım çözümlerini</strong> bir arada ele alıyorum. Adariva, Adapir, Adakar,
+        Karakadılar ve Yaser gibi turizm acentalarıyla gerçekleştirilen çalışmalarda net okunabilirlik, hızlı erişim ve
+        güncel dijital sunum önceliklendirilir.
+      </p>
+      <div class="agency-tags" aria-label="Çalışılan Turizm Acentaları">
+        <span class="agency-chip">Adariva Turizm</span>
+        <span class="agency-chip">Adapir Turizm</span>
+        <span class="agency-chip">Adakar Turizm</span>
+        <span class="agency-chip">Karakadılar Turizm</span>
+        <span class="agency-chip">Yaser Turizm</span>
+      </div>
       <ul class="focus-list">
         <li>
-          <strong>Günlük Odaklı Mobil Uygulamalar:</strong> Karmaşık menülerden uzak, hızlı açılan ve günlük akışı kolaylaştıran sade mobil çözümler.
+          <strong>Afiş ve Görsel Tanıtım:</strong> Acenta duyuruları, sefer bilgileri ve kampanyalar için hiyerarşisi net, dikkat çekici afiş tasarımları.
         </li>
         <li>
-          <strong>Turizm Sektörü Dijital Çözümleri:</strong> Acentalar ve ulaşım/turizm işletmeleri için bilgilendirici web sayfaları ve düzenli panel görünümleri.
+          <strong>Yazılım ve Web Arayüzleri:</strong> Turizm işletmelerinin takip ve sunum ihtiyaçlarına yönelik düzenli web sayfaları ve panel/yazılım yapıları.
         </li>
         <li>
-          <strong>Arayüz (UI) ve Deneyim (UX):</strong> Okunabilir tipografi, dengeli kart yapısı ve mobil/masaüstü uyumlu temiz sayfa düzenleri.
+          <strong>Mobil ve Kullanıcı Deneyimi:</strong> Hem mobilde hem masaüstünde akıcı çalışan, sade ve pratik arayüz kurguları.
         </li>
       </ul>
     </section>
